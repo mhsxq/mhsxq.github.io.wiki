@@ -1,2 +1,2 @@
-Welcome to the mhsxq.github.io wiki!\n
+Welcome to the mhsxq.github.io wiki!
 hello world
